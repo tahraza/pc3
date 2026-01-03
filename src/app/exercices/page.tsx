@@ -1,24 +1,24 @@
 'use client'
 
 import { useState } from 'react'
-import { ClipboardList, Calculator, Variable, Shapes, BarChart2, ChevronRight, FileText, HelpCircle, FileQuestion } from 'lucide-react'
+import { ClipboardList, FlaskConical, Target, Zap, Radio, ChevronRight, FileText, HelpCircle, FileQuestion } from 'lucide-react'
 import Link from 'next/link'
 import { exercises, problemExercises } from '@/data/exercises'
 import { chapters } from '@/data/lessons'
 import { cn } from '@/lib/utils'
 
 const chapterIcons = {
-  nombres: Calculator,
-  fonctions: Variable,
-  geometrie: Shapes,
-  statistiques: BarChart2,
+  matiere: FlaskConical,
+  mouvements: Target,
+  energie: Zap,
+  signaux: Radio,
 }
 
 const chapterColors: Record<string, { bg: string; icon: string }> = {
-  'nombres': { bg: 'bg-blue-100 dark:bg-blue-900/30', icon: 'text-blue-600 dark:text-blue-400' },
-  'fonctions': { bg: 'bg-purple-100 dark:bg-purple-900/30', icon: 'text-purple-600 dark:text-purple-400' },
-  'geometrie': { bg: 'bg-teal-100 dark:bg-teal-900/30', icon: 'text-teal-600 dark:text-teal-400' },
-  'statistiques': { bg: 'bg-orange-100 dark:bg-orange-900/30', icon: 'text-orange-600 dark:text-orange-400' },
+  'matiere': { bg: 'bg-teal-100 dark:bg-teal-900/30', icon: 'text-teal-600 dark:text-teal-400' },
+  'mouvements': { bg: 'bg-blue-100 dark:bg-blue-900/30', icon: 'text-blue-600 dark:text-blue-400' },
+  'energie': { bg: 'bg-amber-100 dark:bg-amber-900/30', icon: 'text-amber-600 dark:text-amber-400' },
+  'signaux': { bg: 'bg-purple-100 dark:bg-purple-900/30', icon: 'text-purple-600 dark:text-purple-400' },
 }
 
 const difficultyColors = {

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { Brain, RotateCcw, ChevronLeft, ChevronRight, Shuffle, Calculator, Variable, Shapes, BarChart2, Clock, Trophy, Target } from 'lucide-react'
+import { Brain, RotateCcw, ChevronLeft, ChevronRight, Shuffle, FlaskConical, Target, Zap, Radio, Clock, Trophy } from 'lucide-react'
 import { flashcards, Flashcard } from '@/data/flashcards'
 import { chapters } from '@/data/lessons'
 import { cn } from '@/lib/utils'
@@ -11,10 +11,10 @@ import { useFlashcardStore, simpleToSM2Quality, getMasteryLevel, getMasteryBadge
 import { usePetMessageStore } from '@/stores/petMessageStore'
 
 const chapterIcons = {
-  nombres: Calculator,
-  fonctions: Variable,
-  geometrie: Shapes,
-  statistiques: BarChart2,
+  matiere: FlaskConical,
+  mouvements: Target,
+  energie: Zap,
+  signaux: Radio,
 }
 
 type StudyMode = 'due' | 'all' | 'chapter'

@@ -1,22 +1,22 @@
 'use client'
 
-import { BookOpen, Calculator, Variable, Shapes, BarChart2, Clock, ChevronRight } from 'lucide-react'
+import { BookOpen, FlaskConical, Target, Zap, Radio, Clock, ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 import { lessons, chapters } from '@/data/lessons'
 import { cn } from '@/lib/utils'
 
 const chapterIcons = {
-  nombres: Calculator,
-  fonctions: Variable,
-  geometrie: Shapes,
-  statistiques: BarChart2,
+  matiere: FlaskConical,
+  mouvements: Target,
+  energie: Zap,
+  signaux: Radio,
 }
 
 const chapterColors: Record<string, { bg: string; icon: string }> = {
-  'nombres': { bg: 'bg-blue-100 dark:bg-blue-900/30', icon: 'text-blue-600 dark:text-blue-400' },
-  'fonctions': { bg: 'bg-purple-100 dark:bg-purple-900/30', icon: 'text-purple-600 dark:text-purple-400' },
-  'geometrie': { bg: 'bg-teal-100 dark:bg-teal-900/30', icon: 'text-teal-600 dark:text-teal-400' },
-  'statistiques': { bg: 'bg-orange-100 dark:bg-orange-900/30', icon: 'text-orange-600 dark:text-orange-400' },
+  'matiere': { bg: 'bg-teal-100 dark:bg-teal-900/30', icon: 'text-teal-600 dark:text-teal-400' },
+  'mouvements': { bg: 'bg-blue-100 dark:bg-blue-900/30', icon: 'text-blue-600 dark:text-blue-400' },
+  'energie': { bg: 'bg-amber-100 dark:bg-amber-900/30', icon: 'text-amber-600 dark:text-amber-400' },
+  'signaux': { bg: 'bg-purple-100 dark:bg-purple-900/30', icon: 'text-purple-600 dark:text-purple-400' },
 }
 
 export default function LeconsPage() {
@@ -26,7 +26,7 @@ export default function LeconsPage() {
         <div className="mb-8">
           <h1 className="flex items-center gap-3 text-3xl font-bold text-slate-900 dark:text-slate-100">
             <BookOpen className="h-8 w-8 text-primary-600" />
-            Leçons de Maths 3<sup>ème</sup>
+            Leçons de Physique-Chimie 3<sup>ème</sup>
           </h1>
           <p className="mt-2 text-slate-600 dark:text-slate-400">
             Tout le programme du Brevet avec des exemples concrets
